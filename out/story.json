@@ -1,0 +1,72 @@
+{
+  "pack_id": "a56d47b8-d130-4711-80b9-a8d8f3d2ff36",
+  "title": "Top Moments — Celtic vs Kilmarnock",
+  "pages": [
+    {
+      "type": "cover",
+      "headline": "Celtic vs Kilmarnock",
+      "subheadline": "2025-11-09",
+      "image": "../assets/21521990.jpg"
+    },
+    {
+      "type": "highlight",
+      "minute": 9,
+      "headline": "GOAL — Johnny Kenny (10')",
+      "caption": "Goal! Celtic 1, Kilmarnock 0. Johnny Kenny (Celtic) left footed shot from very close range to the bottom left corner. Assisted by Reo Hatate.",
+      "image": "../assets/21522071.jpg",
+      "explanation": "goal=5"
+    },
+    {
+      "type": "highlight",
+      "minute": 50,
+      "headline": "GOAL — Kieran Tierney (51')",
+      "caption": "Goal! Celtic 2, Kilmarnock 0. Kieran Tierney (Celtic) left footed shot from outside the box to the bottom right corner. Assisted by Liam Scales.",
+      "image": "../assets/21522345.jpg",
+      "explanation": "goal=5"
+    },
+    {
+      "type": "highlight",
+      "minute": 84,
+      "headline": "GOAL — Daizen Maeda (85')",
+      "caption": "Goal! Celtic 3, Kilmarnock 0. Daizen Maeda (Celtic) right footed shot from the right side of the box to the bottom right corner. Assisted by Arne Engels with a through ball.",
+      "image": "../assets/21522414.jpg",
+      "explanation": "goal=5 + late_bonus=1"
+    },
+    {
+      "type": "highlight",
+      "minute": 86,
+      "headline": "SHOT SAVED — Daizen Maeda (87')",
+      "caption": "Attempt saved. Daizen Maeda (Celtic) right footed shot from outside the box is saved in the centre of the goal by Eddie Beach (Kilmarnock). Assisted by Anthony Ralston with a through ball.",
+      "image": "../assets/21522414.jpg",
+      "explanation": "attempt saved=3 + late_bonus=1"
+    },
+    {
+      "type": "highlight",
+      "minute": 91,
+      "headline": "PENALTY MISSED — Penalty conceded by James Brown (90'+2')",
+      "caption": "Penalty conceded by James Brown (Kilmarnock) after a foul in the penalty area.",
+      "image": "../assets/21522436.jpg",
+      "explanation": "penalty lost=4 + late_bonus=1"
+    },
+    {
+      "type": "highlight",
+      "minute": 92,
+      "headline": "PENALTY GOAL — Arne Engels (90'+3')",
+      "caption": "Goal! Celtic 4, Kilmarnock 0. Arne Engels (Celtic) converts the penalty with a right footed shot to the bottom left corner.",
+      "image": "../assets/21522436.jpg",
+      "explanation": "penalty goal=5 + late_bonus=1"
+    },
+    {
+      "type": "info",
+      "headline": "Full Time",
+      "body": "Celtic 4 — Kilmarnock 0"
+    }
+  ],
+  "metrics": {
+    "goals": 4,
+    "highlights": 6,
+    "total_events": 102
+  },
+  "source": "data/match_events.json",
+  "created_at": "2026-05-19T16:51:21.752319Z"
+}
